@@ -153,5 +153,4 @@ void loop(){
   
   screenSequencer();
   mqttPublishMgr();
-
 }

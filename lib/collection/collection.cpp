@@ -13,8 +13,8 @@ volatile uint32 last_pressed = 0U; //For debouncing COL_DONE_BTN
 //Always returns 0 (sucessful).
 uint8 collectionConfig(void)
 {
-    pinMode(COL_DONE_BTN, INPUT);
-    attachInterrupt(COL_DONE_BTN, onClusterCollected, RISING);
+    pinMode(COL_DONE_BTN, INPUT_PULLUP);
+    attachInterrupt(COL_DONE_BTN, onClusterCollected, FALLING);
     Serial.println("Follow the route.");
     screen = 2U;
     return 0;

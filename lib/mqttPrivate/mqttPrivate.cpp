@@ -1,4 +1,3 @@
-#include <platformTypes.h>
 #include <Arduino.h>
 
 #include <mqttCfg.h>
