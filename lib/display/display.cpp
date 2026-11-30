@@ -24,8 +24,8 @@ const uint32 timeouts[4] = {MSG_0_TOUT, MSG_1_TOUT, MSG_2_TOUT, MSG_3_TOUT};
 
 uint16 next_bins[8] = {0U, 0U, 0U, 0U, 0U, 0U, 0U, 0U};
 
-//Initializes he display and cleans it.
-//Alwas returns 0 (successful).
+//Initializes the display and cleans it.
+//Always returns 0 (successful).
 uint8 displayConfig(void)
 {
     display.begin(DSP_WIDTH, DSP_HEIGHT);
